@@ -1,9 +1,9 @@
-[![GitHub Workflow Status (branch)](https://img.shields.io/github/actions/workflow/status/yyle88/must/release.yml?branch=main&label=BUILD)](https://github.com/yyle88/must/actions/workflows/release.yml?query=branch%3Amain)
-[![GoDoc](https://pkg.go.dev/badge/github.com/yyle88/must)](https://pkg.go.dev/github.com/yyle88/must)
-[![Coverage Status](https://img.shields.io/coveralls/github/yyle88/must/main.svg)](https://coveralls.io/github/yyle88/must?branch=main)
+[![GitHub Workflow Status (branch)](https://img.shields.io/github/actions/workflow/status/JawherKl/must/release.yml?branch=main&label=BUILD)](https://github.com/JawherKl/must/actions/workflows/release.yml?query=branch%3Amain)
+[![GoDoc](https://pkg.go.dev/badge/github.com/JawherKl/must)](https://pkg.go.dev/github.com/JawherKl/must)
+[![Coverage Status](https://img.shields.io/coveralls/github/JawherKl/must/main.svg)](https://coveralls.io/github/JawherKl/must?branch=main)
 [![Supported Go Versions](https://img.shields.io/badge/Go-1.22%2C%201.23%2C%201.24%2C%201.25-lightgrey.svg)](https://go.dev/)
-[![GitHub Release](https://img.shields.io/github/release/yyle88/must.svg)](https://github.com/yyle88/must/releases)
-[![Go Report Card](https://goreportcard.com/badge/github.com/yyle88/must)](https://goreportcard.com/report/github.com/yyle88/must)
+[![GitHub Release](https://img.shields.io/github/release/JawherKl/must.svg)](https://github.com/JawherKl/must/releases)
+[![Go Report Card](https://goreportcard.com/badge/github.com/JawherKl/must)](https://goreportcard.com/report/github.com/JawherKl/must)
 
 # must
 

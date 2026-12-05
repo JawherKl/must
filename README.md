@@ -400,6 +400,12 @@ Welcome to contribute to this project via submitting merge requests and reportin
 
 ---
 
-## GitHub Stars
+## Star History
 
-[![Stargazers](https://starchart.cc/yyle88/must.svg?variant=adaptive)](https://starchart.cc/yyle88/must)
+<a href="https://www.star-history.com/?repos=jawherkl%2Fmust&type=date&legend=top-left">
+ <picture>
+   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=jawherkl/must&type=date&theme=dark&legend=top-left" />
+   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=jawherkl/must&type=date&legend=top-left" />
+   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=jawherkl/must&type=date&legend=top-left" />
+ </picture>
+</a>
